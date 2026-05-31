@@ -1,0 +1,19 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - heading "English Diary" [level=1] [ref=e6]
+      - button "+ 새 일기 쓰기" [ref=e7] [cursor=pointer]
+  - generic [ref=e10]:
+    - button "전체" [ref=e11] [cursor=pointer]
+    - button "Daily" [ref=e12] [cursor=pointer]
+    - button "Travel" [ref=e13] [cursor=pointer]
+    - button "Work" [ref=e14] [cursor=pointer]
+    - button "Study" [ref=e15] [cursor=pointer]
+    - button "Food" [ref=e16] [cursor=pointer]
+    - button "Health" [ref=e17] [cursor=pointer]
+  - main [ref=e18]:
+    - generic [ref=e19]:
+      - paragraph [ref=e20]: 📖
+      - paragraph [ref=e21]: 아직 일기가 없어요
+      - paragraph [ref=e22]: 첫 번째 영어 일기를 써보세요!
+      - button "첫 일기 쓰기" [ref=e23] [cursor=pointer]

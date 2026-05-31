@@ -1,0 +1,39 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - heading "English Diary" [level=1] [ref=e6]
+      - generic [ref=e7]:
+        - button "라이트 모드로 전환" [ref=e8] [cursor=pointer]:
+          - img [ref=e9]
+        - button "+ 쓰기" [ref=e12] [cursor=pointer]:
+          - generic [ref=e13]: + 쓰기
+  - main [ref=e24]:
+    - generic [ref=e31]:
+      - heading "새 일기 쓰기" [level=2] [ref=e32]
+      - generic [ref=e33]:
+        - generic [ref=e34]: 날짜
+        - textbox [ref=e35]: 2026-05-30
+      - generic [ref=e36]:
+        - generic [ref=e37]: 제목
+        - textbox "Diary title" [ref=e38]
+      - generic [ref=e39]:
+        - generic [ref=e40]: 영어 본문
+        - textbox "Write your diary in English..." [ref=e41]
+      - generic [ref=e42]:
+        - generic [ref=e43]: 카테고리
+        - generic [ref=e44]:
+          - button "Daily" [ref=e45] [cursor=pointer]
+          - button "Travel" [ref=e46] [cursor=pointer]
+          - button "Work" [ref=e47] [cursor=pointer]
+          - button "Study" [ref=e48] [cursor=pointer]
+          - button "Food" [ref=e49] [cursor=pointer]
+          - button "Health" [ref=e50] [cursor=pointer]
+        - generic [ref=e51]:
+          - textbox "커스텀 카테고리 추가" [ref=e52]
+          - button "추가" [ref=e53] [cursor=pointer]
+      - generic [ref=e54]:
+        - generic [ref=e55]: 반성란 (선택)
+        - textbox "오늘 일기를 쓰면서 느낀 점, 아쉬운 점..." [ref=e56]
+      - generic [ref=e57]:
+        - button "취소" [ref=e58] [cursor=pointer]
+        - button "저장" [ref=e59] [cursor=pointer]
